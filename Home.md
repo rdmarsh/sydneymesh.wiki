@@ -1,1 +1,1 @@
-Welcome to the sydneymesh wiki!
+* [[QuickStart]]
